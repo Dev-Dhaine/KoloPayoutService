@@ -1,6 +1,3 @@
 namespace KoloPayoutService.Models;
 
-public enum MerchantStatus
-{
-
-}
+public enum MerchantStatus { Active, Suspended }
