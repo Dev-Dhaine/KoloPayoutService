@@ -10,6 +10,7 @@ public class AppDbContext : DbContext
     public DbSet<Models.Merchant> Merchants => Set<Models.Merchant>();
     public DbSet<Models.BankAccount> BankAccounts => Set<Models.BankAccount>();
     public DbSet<Models.Wallet> Wallets => Set<Models.Wallet>();
+    public DbSet<Models.AuditLog> AuditLogs => Set<Models.AuditLog>();
 
     protected override void ConfigureConventions(ModelConfigurationBuilder configurationBuilder)
     {

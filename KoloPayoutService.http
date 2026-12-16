@@ -1,6 +1,13 @@
-@KoloPayoutService_HostAddress = http://localhost:5139
+@KoloPayoutService_HostAddress = http://localhost:5139/api/merchants
 
-GET {{KoloPayoutService_HostAddress}}/weatherforecast/
+GET {{KoloPayoutService_HostAddress}}/50b81266-fd2a-44ce-92e3-65a64bf2d0c3
 Accept: application/json
 
-###
+### Create a merchant
+POST {{KoloPayoutService_HostAddress}}
+Content-Type: application/json
+
+{
+  "name": "Test Merchant",
+  "email": "test@example.com"
+}
