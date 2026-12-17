@@ -1,11 +1,13 @@
 using KoloPayoutService.Dtos;
 using Microsoft.AspNetCore.Mvc;
 using KoloPayoutService.Contracts;
+using Microsoft.AspNetCore.Authorization;
 
 namespace KoloPayoutService.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
+    [Authorize]
     public class MerchantsController(IMerchantService merchantService) : ControllerBase
     {
         private string Actor => User.Identity?.Name ?? "unknown";
