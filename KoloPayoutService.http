@@ -1,4 +1,5 @@
 @KoloPayoutService_HostAddress = http://localhost:5139/api/merchants
+@KoloPayoutService_Auth_HostAddress = http://localhost:5139/api/authentication
 
 GET {{KoloPayoutService_HostAddress}}/50b81266-fd2a-44ce-92e3-65a64bf2d0c3
 Accept: application/json
@@ -9,5 +10,17 @@ Content-Type: application/json
 
 {
   "name": "Test Merchant",
-  "email": "test@example.com"
+  "email": "dhaine@example.com",
+  "password": "password123"
 }
+
+###
+POST {{KoloPayoutService_Auth_HostAddress}}/token
+Content-Type: application/json
+
+{
+  "email": "dhaine@example.com",
+  "password": "password123f"
+}
+
+###
