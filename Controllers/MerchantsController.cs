@@ -7,7 +7,6 @@ namespace KoloPayoutService.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    [Authorize]
     public class MerchantsController(IMerchantService merchantService) : ControllerBase
     {
         private string Actor => User.Identity?.Name ?? "unknown";
