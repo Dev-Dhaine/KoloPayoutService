@@ -12,6 +12,10 @@ public class AppDbContext : DbContext
     public DbSet<Models.Wallet> Wallets => Set<Models.Wallet>();
     public DbSet<Models.AuditLog> AuditLogs => Set<Models.AuditLog>();
 
+    public DbSet<Models.Payout> Payouts => Set<Models.Payout>();
+    public DbSet<Models.IdempotencyRecord> IdempotencyRecords => Set<Models.IdempotencyRecord>();
+    public DbSet<Models.LedgerEntry> LedgerEntries => Set<Models.LedgerEntry>();
+
     protected override void ConfigureConventions(ModelConfigurationBuilder configurationBuilder)
     {
         configurationBuilder.Properties<Money>().HaveConversion<MoneyConverter>();
